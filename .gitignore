@@ -24,6 +24,7 @@ desktop.ini
 .claude-cache/
 claude-code.log
 .claude-workspace/
+claude.md
 
 # Node modules (if you add npm later)
 node_modules/
