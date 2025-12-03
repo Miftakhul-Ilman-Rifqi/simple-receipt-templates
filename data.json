@@ -1,0 +1,607 @@
+{
+    "lunas": [
+        {
+            "urlImage": "assets/images/receipts/receipt1.jpg",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt2.jpg",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt3.jpg",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt4.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt5.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt6.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt7.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        }
+    ],
+    "tertunda": [
+        {
+            "urlImage": "https://i.postimg.cc/fTWLLNM5/69b08e148ba2a5884b8d3f62118fbe6c.jpg",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "command": "alignCenter"
+                },
+                {
+                    "params": ["INVOICE"],
+                    "command": "println"
+                },
+                {
+                    "command": "setTextSize",
+                    "params": [1, 1]
+                },
+                {
+                    "params": ["PENDING PAYMENT"],
+                    "command": "println"
+                },
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "command": "printDashedLine"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": ["Invoice #:", "{{invoice_number}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "params": ["Date:", "{{date}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "params": ["Due Date:", "{{due_date}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Amount:", "{{amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "params": ["Status:", "PENDING"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "printDashedLine"
+                },
+                {
+                    "command": "alignCenter"
+                },
+                {
+                    "params": ["Please complete payment"],
+                    "command": "println"
+                },
+                {
+                    "params": ["before due date"],
+                    "command": "println"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt4.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt6.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt3.jpg",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt2.jpg",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt5.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt1.jpg",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        },
+        {
+            "urlImage": "assets/images/receipts/receipt7.png",
+            "code": [
+                {
+                    "command": "setTextNormal"
+                },
+                {
+                    "params": ["TOTAL:", "{{total_amount}}"],
+                    "command": "leftRight"
+                },
+                {
+                    "command": "alignLeft"
+                },
+                {
+                    "params": [true],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Terbalik nih"],
+                    "command": "println"
+                },
+                {
+                    "params": [false],
+                    "command": "upsideDown"
+                },
+                {
+                    "params": ["Tidak Terbalik"],
+                    "command": "println"
+                },
+                {
+                    "command": "newLine"
+                },
+                {
+                    "params": ["Kiri", "Kanan"],
+                    "command": "leftRight"
+                }
+            ]
+        }
+    ]
+}
